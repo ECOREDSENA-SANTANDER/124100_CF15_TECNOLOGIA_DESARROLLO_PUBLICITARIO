@@ -89,10 +89,10 @@ export default {
       ],
     },
     cuestionario: {
-      tema: 'Nombre del CF',
+      tema: 'Analítica web',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> Evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
+        '<b> Objetivo:</b> verificar la comprensión de la analítica web y la interpretación de métricas de redes sociales y Google Analytics.',
       barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!..',
       titulo_reprobado: 'VUELVA A INTENTARLO..',
@@ -100,404 +100,645 @@ export default {
         {
           id: 1,
           texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+            'Una empresa detecta bajo rendimiento de su campaña digital mientras está activa. ¿Qué acción corresponde?',
           imagen: require('@/assets/actividad/imagen1.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: 'Esperar el cierre de la campaña.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto:
-                'Seleccionar y editar capas que identifican márgenes, pistas y componentes.',
+              texto: 'Analizar los datos y ajustar la estrategia.',
               esCorrecta: true,
             },
             {
               id: 'c',
-              texto: 'Ajustar automáticamente las pistas de cada componente.',
+              texto: 'Eliminar los registros anteriores.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Modificar el tamaño de los componentes.',
+              texto: 'Aumentar la pauta sin evaluar resultados.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Reconoce el valor de ajustar estrategias con datos.',
+          mensaje_incorrecto: 'Revise la finalidad de la analítica web.',
         },
         {
           id: 2,
           texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen1.png'),
+            'Una marca analiza información generada por sus redes sociales para orientar decisiones comerciales. ¿Qué tendencia aplica?',
+          imagen: require('@/assets/actividad/imagen2.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: 'Mobile analytics.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: '<em>Auto</em>',
+              texto: 'Análisis de inventarios.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: '<em>Text</em>',
-              esCorrecta: true,
+              texto: 'Medición de ventas físicas.',
+              esCorrecta: false,
             },
             {
               id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
+              texto: 'Social analytics.',
+              esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Identifica el análisis de datos de redes sociales.',
+          mensaje_incorrecto: 'Revise las tendencias de analítica web.',
         },
         {
           id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
-          imagen: require('@/assets/actividad/imagen1.png'),
+          texto:
+            'Una empresa estudia los datos generados por su aplicación para teléfonos inteligentes. ¿Qué tendencia utiliza?',
+          imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Para borrar conexiones.',
-              esCorrecta: false,
+              texto: 'Mobile analytics.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto:
-                'Para cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'Social analytics.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Para agregar nuevas capas.',
+              texto: 'Publicidad exterior.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Para resaltar conexiones de pines.',
-              esCorrecta: true,
+              texto: 'Investigación de precios.',
+              esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Reconoce el análisis de datos de aplicaciones móviles.',
+          mensaje_incorrecto: 'Revise el concepto de mobile analytics.',
         },
         {
           id: 4,
           texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
+            'Una organización integra grandes volúmenes de datos de sitios web y sistemas de información. ¿Qué tendencia aplica?',
+          imagen: require('@/assets/actividad/imagen4.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Medición de alcance.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Segmentación por dispositivo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Big data.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Medición de clics.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Identifica el aprovechamiento de grandes volúmenes de datos.',
+          mensaje_incorrecto: 'Revise el concepto de big data.',
+        },
+        {
+          id: 5,
+          texto:
+            'Un anuncio de Facebook llega a 800 personas y registra 1200 impresiones. ¿Qué dato corresponde al alcance?',
+          imagen: require('@/assets/actividad/imagen5.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: '1200 impresiones.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: '800 personas.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: '400 impresiones adicionales.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: '2000 registros.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Distingue las personas alcanzadas de las impresiones.',
+          mensaje_incorrecto:
+            'Revise la diferencia entre alcance e impresiones.',
+        },
+        {
+          id: 6,
+          texto:
+            'Una publicación recibe comentarios, reacciones y contenido compartido. ¿Qué métrica reúne estas acciones?',
+          imagen: require('@/assets/actividad/imagen6.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Visitas al perfil.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Alcance de historias.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Total de seguidores.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Interacción con la publicación.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Identifica las acciones que conforman la interacción.',
+          mensaje_incorrecto: 'Revise las métricas de interacción en Facebook.',
+        },
+        {
+          id: 7,
+          texto:
+            'Una página obtiene seguidores sin invertir en pauta. ¿Cómo se clasifican estos seguidores?',
+          imagen: require('@/assets/actividad/imagen7.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Orgánicos.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Pagados.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Anulados.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Promocionados.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto: 'Reconoce el crecimiento sin publicidad pagada.',
+          mensaje_incorrecto: 'Revise la clasificación de seguidores.',
+        },
+        {
+          id: 8,
+          texto:
+            'Una agencia quiere identificar cuántas personas pulsaron el enlace de un anuncio de Facebook. ¿Qué métrica debe consultar?',
+          imagen: require('@/assets/actividad/imagen8.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Recomendaciones.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Alcance.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Clics en el enlace.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Total de seguidores.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto: 'Identifica la métrica de acceso mediante enlaces.',
+          mensaje_incorrecto: 'Revise las métricas del centro de anuncios.',
+        },
+        {
+          id: 9,
+          texto:
+            'Una marca necesita elegir el horario de publicación en Facebook. ¿Qué información resulta pertinente?',
+          imagen: require('@/assets/actividad/imagen9.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Total histórico de recomendaciones.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Momentos de conexión de sus seguidores.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Presupuesto total de producción.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Cantidad de páginas administradas.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Relaciona los horarios de conexión con la programación.',
+          mensaje_incorrecto: 'Revise las estadísticas de publicaciones.',
+        },
+        {
+          id: 10,
+          texto:
+            'Una empresa desea conocer la edad y el sexo de las personas alcanzadas en Facebook. ¿Qué apartado debe consultar?',
+          imagen: require('@/assets/actividad/imagen10.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Centro de anuncios.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Historias.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Visitas por sección.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Personas.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Identifica los datos demográficos de la audiencia.',
+          mensaje_incorrecto: 'Revise las estadísticas de personas.',
+        },
+        {
+          id: 11,
+          texto:
+            'Una marca quiere saber cuántas veces los usuarios conservaron una publicación de Instagram para consultarla después. ¿Qué dato utiliza?',
           imagen: require('@/assets/actividad/imagen1.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Text</em>',
-              esCorrecta: false,
+              texto: 'Veces guardada.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto: '<em>Layer</em>',
+              texto: 'Visitas al perfil.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: '<em>Board</em>',
-              esCorrecta: true,
-            },
-            {
-              id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto:
-                'Enrutar manualmente las pistas que no se ajustaron automáticamente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Resaltar las conexiones de los pines.',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'Crear una nueva capa en el diseño.',
+              texto: 'Impresiones.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto:
-                'Cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'Seguimientos.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 6,
-          texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Borrar componentes.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Ajustar automáticamente las pistas en cada componente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Crear nuevas conexiones de pines.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Seleccionar y editar capas.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 7,
-          texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Colocar los componentes en un solo bloque.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Agrupar los componentes en bloques funcionales.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Alinear todos los terminales a la derecha.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Colocar los terminales lo más alejados posible.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 8,
-          texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'bValues',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 9,
-          texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 10,
-          texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 11,
-          texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto: 'Reconoce la métrica de publicaciones guardadas.',
+          mensaje_incorrecto:
+            'Revise las métricas de publicaciones de Instagram.',
         },
         {
           id: 12,
           texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
+            'Una historia de Instagram registra numerosos abandonos. ¿A qué grupo de métricas pertenece este dato?',
+          imagen: require('@/assets/actividad/imagen2.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Crecimiento.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Descubrimiento.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Navegación.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Datos demográficos.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Identifica los abandonos como datos de navegación.',
+          mensaje_incorrecto: 'Revise las métricas de historias.',
+        },
+        {
+          id: 13,
+          texto:
+            'Una empresa quiere identificar las ciudades donde se concentran sus seguidores de Instagram. ¿Qué dato debe analizar?',
           imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
+              texto: 'Veces compartida.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 13,
-          texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: require('@/assets/actividad/imagen4.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
+              texto: 'Lugares principales.',
               esCorrecta: true,
             },
             {
-              id: 'b',
-              texto: 'Falso',
+              id: 'c',
+              texto: 'Impresiones del perfil.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Retrocesos.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Reconoce la información geográfica de los seguidores.',
+          mensaje_incorrecto: 'Revise las métricas del público de Instagram.',
         },
         {
           id: 14,
           texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
+            'Una cuenta de Instagram incorpora 90 seguidores y pierde 20 en una semana. ¿Qué métrica permite estudiar esta variación?',
           imagen: require('@/assets/actividad/imagen4.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Alcance.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Impresiones.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Visitas al perfil.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Crecimiento.',
               esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto: 'Relaciona las altas y bajas con el crecimiento.',
+          mensaje_incorrecto: 'Revise la métrica de crecimiento de seguidores.',
         },
         {
           id: 15,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
-          imagen: require('@/assets/actividad/imagen4.png'),
+            'Una tienda virtual necesita conocer cómo llegan los usuarios a su sitio y cómo interactúan con él. ¿Qué herramienta es pertinente?',
+          imagen: require('@/assets/actividad/imagen5.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Google Analytics.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Editor de piezas gráficas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Gestor de inventarios.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Procesador de textos.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto: 'Reconoce la utilidad de Google Analytics.',
+          mensaje_incorrecto: 'Revise los propósitos de Google Analytics.',
+        },
+        {
+          id: 16,
+          texto:
+            'Una empresa requiere distinguir las visitas desde computadores, móviles y tabletas. ¿Qué dimensión debe analizar?',
+          imagen: require('@/assets/actividad/imagen6.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Idioma.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Ubicación geográfica.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Tipo de dispositivo.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Intereses.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Identifica la dimensión que clasifica los equipos de acceso.',
+          mensaje_incorrecto: 'Revise las dimensiones de audiencia.',
+        },
+        {
+          id: 17,
+          texto:
+            'Una campaña registra 1000 impresiones y 50 clics. ¿Cuál es su porcentaje de clics (CTR)?',
+          imagen: require('@/assets/actividad/imagen7.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: '2 %.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: '5 %.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: '20 %.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: '50 %.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Calcula el CTR dividiendo los clics entre las impresiones.',
+          mensaje_incorrecto: 'Revise el cálculo del CTR.',
+        },
+        {
+          id: 18,
+          texto:
+            'Una campaña invierte $60.000 y obtiene 300 clics. ¿Cuál es el costo promedio por clic (CPC)?',
+          imagen: require('@/assets/actividad/imagen8.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: '$20.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: '$50.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: '$300.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: '$200.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Calcula el CPC dividiendo el costo entre los clics.',
+          mensaje_incorrecto: 'Revise el concepto de costo por clic.',
+        },
+        {
+          id: 19,
+          texto:
+            'Una empresa quiere distinguir las visitas provenientes de búsqueda orgánica, correo y redes sociales. ¿Qué dato debe consultar?',
+          imagen: require('@/assets/actividad/imagen9.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Agrupación de canales.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Rangos de edad.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Tipo de dispositivo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Valor del ciclo de vida.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Identifica la procedencia del tráfico mediante los canales.',
+          mensaje_incorrecto: 'Revise las métricas de adquisición.',
+        },
+        {
+          id: 20,
+          texto:
+            'Una marca desea evaluar sus estrategias en LinkedIn y TikTok. ¿Qué acción es pertinente?',
+          imagen: require('@/assets/actividad/imagen10.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Utilizar solo las cifras de Facebook.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Medir únicamente el presupuesto.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Analizar las estadísticas de cada red social.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Aplicar los resultados de Instagram sin cambios.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Reconoce la utilidad de las estadísticas de cada plataforma.',
+          mensaje_incorrecto: 'Revise las métricas de otras redes sociales.',
         },
       ],
-      mensaje_final_aprobado: '¡Excelente! Ha superado la actividad.',
+      mensaje_final_aprobado:
+        'Ha alcanzado al menos el 70 % de respuestas correctas. Demuestra comprensión del componente formativo.',
       mensaje_final_reprobado:
-        'Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
+        'Aún no ha alcanzado el 70 % de respuestas correctas. Revise los contenidos del componente y realice nuevamente el cuestionario.',
     },
   }),
 }
