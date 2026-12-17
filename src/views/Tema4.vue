@@ -119,7 +119,7 @@
         p.mb-5.ps-5 Las mediciones de audiencia son una información con mucho valor para la empresa. Estas permiten conocer el perfil en detalle de los visitantes de una página para la toma de decisiones. Se encuentra:
         .row.ps-5.mb-5
           .col-12
-            a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexos/informes_audiencia.pdf')" target="_blank")
+            a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexos/informes_audiencia_en_google_analytics.pdf')" target="_blank")
               span Descargar
               i.fas.fa-dile-download
 

@@ -94,8 +94,8 @@ export default {
       introduccion:
         '<b> Objetivo:</b> verificar la comprensión de la analítica web y la interpretación de métricas de redes sociales y Google Analytics.',
       barajarPreguntas: true,
-      titulo_aprobado: '¡BUEN TRABAJO!..',
-      titulo_reprobado: 'VUELVA A INTENTARLO..',
+      titulo_aprobado: '¡BUEN TRABAJO!',
+      titulo_reprobado: 'VUELVA A INTENTARLO',
       preguntas: [
         {
           id: 1,

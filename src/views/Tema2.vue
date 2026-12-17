@@ -274,7 +274,7 @@
           .col-6.col-md-3.col-lg-6
               img.mt-3.p-3(src='@/assets/curso/temas/tema2/imagen11.svg')
         h2.text-white “Me gusta” de la página
-        p.text-white  Este punto indica el número de “Me gusta” de la página tanto orgánicos, pagos y “Ya no me gusta”. A través de una gráfica lineal se muestran los picos de estas variables y el detalle de cada una de ellas en los que se puede verificar el origen de los “Me gusta” y el porcentaje de cada uno. 
+        p.text-white  Este punto indica el número de “Me gusta” de la página tanto orgánicos, pagos y “Ya no me gusta”. A través de una gráfica lineal se muestran los picos de estas variables y el detalle de cada una de ellas en los que se puede verificar el origen de los “Me gusta” y el porcentaje de cada uno de ellos. 
       .col-sm-12.col-md-12.col-lg-4.tarjeta.bgimg7.p-5
         .row.mb-4
           .col-6.col-md-3.col-lg-6
@@ -293,7 +293,7 @@
         #t_1_1.titulo-segundo.color-secundario.md-5.mt-5
           h2 Alcance
         p.mb-5 Es una de las métricas más relevantes en un plan de medios y hace parte de los objetivos KPI que desde las estrategias de medios se plantean.
-        a.boton.color-acento-botones.mb-5(:href="obtenerLink('/downloads/Anexos/alcance-2.pdf')" target="_blank")
+        a.boton.color-acento-botones.mb-5(:href="obtenerLink('/downloads/Anexos/Anexo_1_Alcance.pdf')" target="_blank")
           span Descargar
           i.fas.fa-file-download
   
@@ -339,7 +339,7 @@
             span.mb-0 #[b  Por edad y sexo:]  personas que iniciaron sesión que vieron el perfil de la página, diferenciado por edad y sexo.
           li.mb-2
             i.fas.fa-check-circle.color-chulo.mb-3
-            span.mb-0 #[b  Por país:]  personas que iniciaron sesión que vieron el perfil de la página, discriminadas por país de origen.
+            span.mb-0 #[b  Por país:]  personas que iniciaron sesión que vieron el perfil de la página discriminada por país de origen. 
           li.mb-2
             i.fas.fa-check-circle.color-chulo.mb-3
             span.mb-0 #[b  Por ciudad:]  personas que iniciaron sesión y que vieron el perfil de la página mostrando la ciudad de origen.

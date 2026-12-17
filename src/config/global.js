@@ -2,7 +2,7 @@ export default {
   global: {
     Name: 'Analítica web',
     Description:
-      'En este componente se abordarán conceptos relacionados con la analítica web, la cual es la medición, análisis y presentación de datos de monitorización a las actividades que una empresa realiza en medios <i>online</i>, con el fin de realizar acciones de mejoramiento de las estrategias y con ello, generar mayor efectividad de los planes de <em>marketing</em> y comunicación digital llevados a cabo por la empresa para dar cumplimiento a los objetivos.',
+      'En este componente se abordarán conceptos relacionados con la analítica web, la cual es la medición, análisis y presentación de datos de monitorización a las actividades que una empresa realiza en medios <em>online</em>, con el fin de realizar acciones de mejoramiento de las estrategias y con ello, generar mayor efectividad de los planes de <em>marketing</em> y comunicación digital llevados a cabo por la empresa para dar cumplimiento a los objetivos.',
     imagenBannerPrincipal: require('@/assets/curso/portada/imagen.svg'),
     fondoBannerPrincipal: require('@/assets/curso/portada/banner-principal-ok.png'),
     imagenesDecorativasBanner: [
@@ -136,12 +136,12 @@ export default {
       {
         nombreRuta: 'tema4',
         numero: '4',
-        titulo: 'Google <i>Analytics</i>',
+        titulo: 'Google <em>Analytics</em>',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '4.1',
-            titulo: 'Informes de audiencia en Google <i>Analytics</i> ',
+            titulo: 'Informes de audiencia en Google <em>Analytics</em> ',
             hash: 't_4_1',
           },
           {
@@ -230,27 +230,27 @@ export default {
         'Forma de medir y analizar los datos de tráfico de un sitio web, a través de la cual se permiten tomar las mejores decisiones y optimizar los objetivos de la empresa.',
     },
     {
-      termino: '<i>Cookies</i>',
+      termino: '<em>Cookies</em>',
       significado:
         'Pequeños fragmentos de información que quedan registrados en el navegador cuando se visita un sitio web y que permiten a este sitio seguir el rastro de la actividad de los usuarios.',
     },
     {
-      termino: '<i>Fanpage</i>',
+      termino: '<em>Fanpage</em>',
       significado:
         'Tambien llamada página de fans, es la plataforma que ofrece Facebook a las empresas, marcas u organizaciones para visibilizar y conectar con los usuarios (Benitez, 2019).',
     },
     {
-      termino: '<i>Hashtag</i>',
+      termino: '<em>Hashtag</em>',
       significado:
         'Etiqueta formada por una palabra o un conjunto de palabras precedidas por el símbolo numeral (#) que transmite una idea, un nombre o un concepto que normalmente va asociado con un mensaje o texto.',
     },
     {
-      termino: '<i>Marketing</i> de contenidos',
+      termino: '<em>Marketing</em> de contenidos',
       significado:
-        'Estrategias de <i>marketing</i> enfocadas en ofrecer contenidos útiles y de ayuda a los usuarios, principalmente a través del <i>blog</i> y del <i>social media marketing</i>.',
+        'Estrategias de <em>marketing</em> enfocadas en ofrecer contenidos útiles y de ayuda a los usuarios, principalmente a través del <em>blog</em> y del <em>social media marketing</em>.',
     },
     {
-      termino: '<i>Retargeting</i>',
+      termino: '<em>Retargeting</em>',
       significado:
         'Nueva técnica de publicidad que consiste en mostrar al usuario productos afines, una especie de filtro personalizado de productos y servicios en los que se está más receptivo a recibir información. El producto te sigue por la red (Benítez, 2019).',
     },
@@ -323,7 +323,7 @@ export default {
         },
         {
           nombre: 'Lucenith Pinilla Moreno',
-          cargo: 'Desarrollador <i>full stack</i> Junior',
+          cargo: 'Desarrollador <em>full stack</em> Junior',
           centro: 'Centro Agroturístico - Regional Santander ',
         },
         {
